@@ -1,6 +1,6 @@
 # JARV1S Status
 
-*Updated: 2026-12-04 07:05 UTC*
+*Updated: 2026-12-05 07:05 UTC*
 
 ## System
 
@@ -8,7 +8,7 @@
 |-------|-------|
 | Active skills | 3 |
 | Open backlog | 6 items |
-| Last AutoDream | 2026-12-04 |
+| Last AutoDream | 2026-12-05 |
 
 ## Capabilities
 
@@ -26,17 +26,17 @@
 | Metric | Value |
 |--------|-------|
 | Total calls | 500 |
-| Estimated cost | €0.4172 |
+| Estimated cost | €0.4161 |
 
 ### Top routes
 
 | Route | Calls |
 |-------|-------|
-| AUTODREAM | 142 |
+| AUTODREAM | 143 |
 | CLASSIFY | 125 |
 | META | 59 |
 | META_VALIDATE | 59 |
-| VOICE | 55 |
+| VOICE | 54 |
 
 ---
 *[jarvis-core](https://github.com/neilvanderhulst/jarvis-core) — private build repo*
