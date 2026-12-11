@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:05:01.394727+00:00",
+  "updated_at": "2026-12-11T07:05:01.887987+00:00",
   "capabilities": {
     "total": 99,
     "by_type": {
@@ -15,13 +15,13 @@
     "active": 3
   },
   "cost_this_period": {
-    "eur": 0.4225,
+    "eur": 0.4243,
     "calls": 500
   },
   "top_routes": [
     [
       "AUTODREAM",
-      147
+      148
     ],
     [
       "CLASSIFY",
@@ -33,14 +33,14 @@
     ],
     [
       "META_VALIDATE",
-      58
+      57
     ],
     [
       "VOICE",
       53
     ]
   ],
-  "last_autodream": "2026-12-10",
+  "last_autodream": "2026-12-11",
   "open_backlog_items": 6,
   "system": "JARV1S \u2014 personal AI assistant",
   "repo": "https://github.com/neilvanderhulst/jarvis-core"
